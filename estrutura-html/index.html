@@ -1,0 +1,54 @@
+<!--
+Uma estrutura básica de HTML é composta por algumas tags chaves
+Dentre elas, a tag html que envolve todo o documento HTML,
+ou seja, todo o documento HTML fica entre a tag de abertura <html>
+e a tag de fechamento </html> 
+
+Abaixo podemos ver a estrutura básica de um HTML
+-->
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Título da Página</title>
+</head>
+<body>
+    <!-- Conteúdo visível da página -->
+</body>
+</html>
+
+<!-- EXPLICAÇÃO: 
+    <!DOCTYPE html> - Declaração que informa ao navegador que o documento é HTML5.
+    Não é uma tag. é uma instrução. 
+    Sem ela, o navegador entra em "modo quirks" (comportamento antigo e inconsistente).
+
+    
+    <html lang="pt-br"></html> - Elemento raiz de todo o documento.
+    Todas as outras tags ficam dentro dele.
+    O atributo lang declara o idioma principal do conteúdo (aqui, português do Brasil), o que ajuda:
+        - Motores de busca a indexar corretamente
+        - Tradutores automáticos
+        - Leitores de tela (acessibilidade)
+
+    
+    <head></head> - Container de metadados, informações sobre o documento que não aparecem na tela.
+    Pense nele como a "ficha técnica" da página.
+
+
+    <meta charset="UTF-8"> - Define a codificação de caracteres do documento.
+    O UTF-8 é o padrão recomendado porque suporta praticamente todos os caracteres do mundo
+    (acentos, emojis, CJK, etc.).
+    Deve estar entre os primeiros 1024 bytes do <head>,
+    antes do <title>, para o navegador interpretar corretamente.
+    
+    
+    <title></title> - Define o título da aba do navegador 
+    e o texto que aparece nos resultados de busca e em bookmarks.
+    É obrigatório em todo documento HTML.
+    e o texto vai entre a tag de abertura e a de fechamento.
+
+    <body></body> - É o corpo visível da página.
+    Tudo que o usuário vê e interage (textos, imagens, botões, links) fica aqui.
+    Pode haver apenas um <body> por documento HTML.
+-->
