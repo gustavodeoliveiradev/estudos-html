@@ -1,0 +1,107 @@
+<!-- Atributos - O que são:
+Os atributos são informações adicionais que podem ser adicionadas a uma tag HTML
+ para fornecer mais detalhes sobre o elemento. 
+ Eles são sempre especificados na tag de abertura e consistem em um nome e um valor, 
+ separados por um sinal de igualdade.
+
+Exemplos de atributos:
+- type: especifica o tipo de campo de entrada (ex: text, email, password);
+- name: especifica o nome do campo de entrada;
+- placeholder: especifica o texto que será exibido como dica ao usuário;
+- src: especifica o caminho da imagem;
+- alt: especifica o texto alternativo da imagem.
+- id: especifica um identificador único para o elemento;
+- class: especifica uma ou mais classes para o elemento, 
+que podem ser usadas para aplicar estilos;
+- style: especifica estilos CSS diretamente no elemento;
+- title: especifica um texto que será exibido como dica ao passar o mouse sobre o elemento;
+- disabled: especifica que o elemento está desativado e não pode ser interagido
+
+Atributos podem ser usados com qualquer tag HTML, 
+mas alguns são específicos para determinados elementos.
+Por exemplo, o atributo "src" é usado apenas com a tag <img> para especificar o caminho da imagem,
+enquanto o atributo "placeholder" é usado apenas com a tag <input> 
+para fornecer uma dica ao usuário sobre o que deve ser digitado no campo de entrada.
+É importante lembrar que os atributos são opcionais, 
+mas podem ser muito úteis para fornecer informações adicionais
+
+sobre o elemento e melhorar a experiência do usuário.
+Exemplo de uso de atributos:
+<strong id="importante">Conteúdo em Negrito(importância)</strong>
+No exemplo acima, a tag <strong> possui o atributo "id" com o valor "importante",
+que pode ser usado para identificar o elemento de forma única na página.
+Neste caso, o atributo "id" é usado para aplicar estilos específicos ao elemento,
+mas ele também pode ser usado para outras finalidades, como vincular o elemento a um script
+ou a um link de âncora.
+Importante ressaltar o atributo "id" deve ser único e só pode ser usado um por elemento na página,
+ou seja, é como se fosse um RG do elemento, 
+não pode haver dois elementos com o mesmo "id" na mesma página.
+
+O atributo "style" é usado para aplicar estilos CSS diretamente no elemento,
+como no exemplo abaixo:
+<strong style="color: blue; font-size: 20px;">Conteúdo em Negrito(importância)</strong>
+No exemplo acima, a tag <strong> possui o atributo "style" com o valor "color: blue; font-size: 20px;",
+que define a cor do texto como azul e o tamanho da fonte como 20 pixels.
+É importante lembrar que o uso do atributo "style" não é recomendado 
+para aplicar estilos em elementos HTML,
+pois ele pode dificultar a manutenção do código e tornar a página menos acessível.
+Contudo, ele serve para aplicar estilos rápidos e específicos em elementos individuais,
+mas mesmo assim ainda é recomendado usar arquivos CSS externos 
+para aplicar estilos de forma consistente em toda a página.
+
+O atributo "class" é usado para aplicar estilos CSS a um grupo de elementos,
+como no exemplo abaixo:
+<strong class="título-principal">Conteúdo em Negrito(importância)</strong>
+No exemplo acima, a tag <strong> possui o atributo "class" com o valor "título-principal",
+que pode ser usado para aplicar estilos específicos a todos os elementos com a mesma classe.
+Nesse caso, o atributo "class" pode ser usado por diversos elementos na página,
+ou seja, é como se fosse um CEP dos elementos.
+Um identificador coletivo, que pode ser usado para agrupar elementos com características semelhantes
+e aplicar estilos de forma consistente em toda a página.
+
+Até aqui falamos de atributos genéricos, que podem ser usados com qualquer tag HTML,
+mas existem também atributos específicos para determinadas tags.
+Por exemplo:
+<input type="text">
+O atributo type é específico para a tag <input>
+e define o tipo de campo de entrada que será exibido na página.
+Ele também podia ser definido como "email", "password", "number", entre outros,
+cada um com suas próprias características e validações.
+Outro exemplo é o atributo "src", que é específico para a tag <img> 
+e define o caminho da imagem que será exibida na página.
+É importante lembrar que os atributos são opcionais,
+mas podem ser muito úteis para fornecer informações adicionais sobre o elemento
+e melhorar a experiência do usuário.
+
+Além do atributo "src", a tag <img> também possui os atributos
+"width" e "height", que definem a largura e altura da imagem, respectivamente
+e também o atributo "alt" que define a descrição da imagem.
+Por exemplo:
+<img src="imagem.jpg" alt="Descrição da imagem" width="300" height="200" />
+-->
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Título da Página</title>
+</head>
+
+<body>
+    <!-- Conteúdo visível da página -->
+    <i>Conteúdo em Itálico</i>
+    <strong id="importante">Conteúdo em Negrito(importância)</strong>
+    <strong class="título-principal"><i>Conteúdo em Negrito(importância) e Itálico</i></strong>
+    <strong style="color: blue;">Meu primeiro <i>HTML!</i></strong>
+    <input type="text" name="nome" placeholder="Digite seu nome" />
+    <input type="number" name="idade" placeholder="Digite sua idade" />
+    <input type="email" name="email" placeholder="Digite seu email" />
+    <input type="password" name="senha" placeholder="Digite sua senha" />
+    <input type="color" name="cor" placeholder="Escolha uma cor" />
+    <input type="date" name="data" placeholder="Escolha uma data" />
+    <img src="imagem.jpg" alt="Descrição da imagem" width="300" height="200" />
+    
+</body>
+
+</html>

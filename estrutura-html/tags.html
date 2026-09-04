@@ -1,0 +1,78 @@
+<!-- Tags - O que são: 
+As tags são os elementos que compõem a estrutura de um documento HTML. 
+Elas são usadas para definir o conteúdo e a semântica da página, 
+permitindo que navegadores e outros agentes interpretem e exibam corretamente o conteúdo. 
+
+Exemplos de tags:
+<1> - tag de abertura;
+</1> - tag de fechamento;
+<1>conteúdo</1> - tag de abertura, conteúdo e tag de fechamento.
+A tag <i> é usada para indicar que o conteúdo dentro dela deve ser exibido em itálico, 
+geralmente para enfatizar ou diferenciar o texto.
+
+<strong> - tag de abertura;
+</strong> - tag de fechamento; 
+<strong>conteúdo</strong> - tag de abertura, conteúdo e tag de fechamento.
+A tag <strong> é usada para indicar que o conteúdo dentro dela deve ser exibido em negrito,
+geralmente para dar ênfase ou importância ao texto.
+
+Podemos usar as duas tags juntas, por exemplo: 
+<strong><i>Conteúdo em negrito e itálico</i></strong>.
+
+Também podemos usar as tags de forma aninhada, ou seja, uma dentro da outra,
+como no exemplo acima, onde o conteúdo em itálico está dentro da tag de negrito, 
+indicando que o texto é importante e também deve ser exibido em itálico.
+Exemplo:
+<strong>Meu primeiro <i>HTML!</i></strong>
+
+Esses foram alguns exemplos de tags HTML, 
+mas existem muitas outras que podem ser usadas para estruturar e formatar o conteúdo de uma página web.
+Nos casos já estudados, as tags <i> e <strong> são usadas para estilizar o texto,
+mas é importante lembrar que elas também têm um significado semântico,
+ou seja, indicam a importância ou ênfase do conteúdo,
+e não apenas a aparência visual. 
+No caso do <i>, ele indica que o conteúdo é de importância menor ou secundária,
+enquanto o <strong> indica que o conteúdo é de importância maior ou principal.
+
+Importante ressaltar que as duas tags estudas são de nível de bloco, 
+ou seja, elas não quebram a linha automaticamente,
+mas podem ser usadas dentro de outras tags de nível de bloco, como <p> (parágrafo) ou <div> (divisão), 
+para criar uma estrutura mais complexa e organizada na página.
+
+As tags estudadas são apenas algumas das muitas tags disponíveis no HTML,
+e cada uma delas tem um propósito específico e deve ser usada de acordo com a necessidade do conteúdo
+Essas tags também são tags com abertura e fechamento, ou seja, 
+elas possuem uma tag de abertura e uma tag de fechamento,
+e o conteúdo que queremos estilizar ou dar ênfase deve ficar entre essas duas tags.
+
+Contudo, há tags que não possuem fechamento, 
+como a tag <br> (quebra de linha) e a tag <img> (imagem),
+que são chamadas de tags auto-fecháveis ou void elements.
+Uma delas é a tag <input>, que é usada para criar campos de entrada de dados em formulários,
+e não possui uma tag de fechamento, pois não há conteúdo a ser exibido dentro dela.
+Por exemplo:
+<input type="text" name="nome" placeholder="Digite seu nome"/>
+Outra tag auto-fechável é a tag <img>, que é usada para exibir imagens na página,
+e também não possui uma tag de fechamento, pois a imagem é exibida diretamente na página.
+-->
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Título da Página</title>
+</head>
+
+<body>
+    <!-- Conteúdo visível da página -->
+    <i>Conteúdo em Itálico</i>
+    <strong>Conteúdo em Negrito(importância)</strong>
+    <strong><i>Conteúdo em Negrito(importância) e Itálico</i></strong>
+    <strong>Meu primeiro <i>HTML!</i></strong>
+    <input type="text" name="nome" placeholder="Digite seu nome" />
+    <img src="imagem.jpg" alt="Descrição da imagem" />
+    
+</body>
+
+</html>
