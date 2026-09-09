@@ -1,0 +1,94 @@
+<!-- Listas:
+ 
+    As listas são usadas para organizar informações em uma estrutura hierárquica, 
+    permitindo que os usuários visualizem e compreendam melhor o conteúdo da página.
+    Existem três tipos principais de listas em HTML: listas ordenadas, 
+    listas não ordenadas e listas de definição.
+    Exemplo de lista ordenada:
+    <ol>
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+    </ol>
+    
+    Exemplo de lista não ordenada:
+    <ul>
+        <li>Item A</li>
+        <li>Item B</li>
+        <li>Item C</li>
+    </ul>
+
+    Exemplo de lista de definição:
+    <dl>
+        <dt>Termo 1</dt>
+        <dd>Definição do termo 1</dd>
+        <dt>Termo 2</dt>
+        <dd>Definição do termo 2</dd>
+    </dl>
+
+    Contudo, é importante lembrar que as listas devem ser usadas de forma adequada e consistente,
+    para garantir que o conteúdo seja apresentado de forma clara e compreensível para os usuários.
+    O uso de listas também pode melhorar a acessibilidade da página,
+    permitindo que os usuários com deficiência visual ou cognitiva naveguem e compreendam melhor o
+    conteúdo da página.
+    Além disso, as listas podem ser estilizadas com CSS para melhorar a aparência visual da página
+    e torná-la mais atraente para os usuários.
+    No entanto, as listas principais são as ordenadas e não ordenadas,
+    que são usadas para apresentar informações em uma sequência 
+    ou em uma lista de itens sem uma ordem específica.
+    As listas de definição são usadas para apresentar termos e suas definições,
+    mas são menos comuns e geralmente usadas em contextos específicos, como glossários ou dicionários.
+    Em resumo, as listas são uma ferramenta importante para organizar informações em uma página web,
+    e devem ser usadas de forma adequada e consistente para garantir que o conteúdo seja apresentado
+    de forma clara e compreensível para os usuários.
+
+-->
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Título da Página</title>
+</head>
+<body>
+    <!-- Conteúdo visível da página -->
+     <ol>
+        <!-- Lista ordenada -->
+        <!-- As listas ordenadas são numeradas por odem -->
+        <!-- as listas precisam das tags filhas que são as <li> -->
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3
+            <ol> <!-- Lista ordenada aninhada -->
+                <li>Item 3.1</li>
+                <li>Item 3.2</li>
+            </ol>
+        </li>
+     </ol>
+
+     <ul>
+        <!-- Lista não ordenada -->
+        <!-- As listas não ordenadas são marcadas por bolinhas -->
+        <!-- as listas precisam das tags filhas que são as <li> -->
+        <li>Item A</li>
+        <li>Item B</li>
+        <li>Item C
+            <ul> <!-- Lista não ordenada aninhada -->
+                <li>Item C.1</li>
+                <li>Item C.2</li>
+            </ul>
+        </li>
+     </ul>
+
+        <dl>
+            <!-- Lista de definição -->
+            <!-- As listas de definição são usadas para apresentar termos e suas definições -->
+            <!-- as listas precisam das tags filhas que neste caso são as <dt> e <dd> -->
+            <dt>Termo 1</dt>
+            <dd>Definição do termo 1</dd>
+            <dt>Termo 2</dt>
+            <dd>Definição do termo 2</dd>
+        </dl>
+    </ul>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!-- Links: 
+    <a>: Links
+        Os links são usados para criar conexões entre páginas web 
+        ou para direcionar o usuário para outros recursos.
+        Exemplo:
+        <a href="https://www.exemplo.com">Visite nosso site</a>
+        O atributo href é usado para especificar o destino do link,
+        que pode ser uma URL absoluta (como no exemplo acima)
+
+        O atributo target é usado para especificar onde o link será aberto,
+        que pode ser em uma nova aba (_blank), na mesma aba (_self),
+        na aba pai (_parent) ou na aba principal (_top)
+        Exemplo:
+        <a href="https://www.exemplo.com" target="_blank">Visite nosso site em uma nova aba</a>
+        <a href="https://www.exemplo.com" target="_self">Visite nosso site na mesma aba</a>
+        <a href="https://www.exemplo.com" target="_parent">Visite nosso site na aba pai</a>
+        <a href="https://www.exemplo.com" target="_top">Visite nosso site na aba principal</a>
+        O atributo target é opcional, e se não for especificado,
+        o link será aberto na mesma aba (_self) por padrão.
+        
+        Exemplo de uso de links em uma lista:
+        <ul>
+            <li><a href="https://www.exemplo.com">Visite nosso site</a></li>
+            <li><a href="https://www.exemplo.com" target="_blank">Visite nosso site em uma nova aba</a></li>
+            <li><a href="https://www.exemplo.com" target="_self">Visite nosso site na mesma aba</a></li>
+            <li><a href="https://www.exemplo.com" target="_parent">Visite nosso site na aba pai</a></li>
+            <li><a href="https://www.exemplo.com" target="_top">Visite nosso site na aba principal</a></li>
+        </ul>
+        É importante lembrar que os links devem ser usados de forma adequada e consistente,
+        para garantir que o conteúdo seja apresentado de forma clara e compreensível para os usuários.
+        O uso de links também pode melhorar a acessibilidade da página,
+        permitindo que os usuários com deficiência visual ou cognitiva naveguem e compreendam melhor o
+        conteúdo da página.
+        Além disso, os links podem ser estilizados com CSS para melhorar a aparência visual da página
+        e torná-la mais atraente para os usuários.
+        Em resumo, os links são uma ferramenta importante para criar conexões entre páginas web
+        e direcionar os usuários para outros recursos,
+        e devem ser usados de forma adequada e consistente para garantir que o conteúdo seja apresentado
+        de forma clara e compreensível para os usuários.
+
+        O atributo title é usado para fornecer informações adicionais sobre o link,
+        que podem ser exibidas como uma dica ao passar o mouse sobre o link.
+        Exemplo:
+        <a href="https://www.exemplo.com" title="Clique aqui para visitar nosso site">Visite nosso site</a>
+        O atributo title é opcional, mas pode ser útil para fornecer informações adicionais sobre o link
+        e melhorar a experiência do usuário.
+-->
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Título da Página</title>
+</head>
+<body>
+    <!-- Conteúdo visível da página -->
+    <h1>Meu primeiro site</h1>
+    <a href="https://www.exemplo.com">Visite nosso site</a>
+    <a href="https://www.exemplo.com" target="_blank">Visite nosso site em uma nova aba</a>
+    <a href="https://www.exemplo.com" target="_self">Visite nosso site na mesma aba</a>
+    <a href="https://www.exemplo.com" target="_parent">Visite nosso site na aba pai</a>
+    <a href="https://www.exemplo.com" target="_top">Visite nosso site na aba principal</a>
+
+    <ul>
+        <li><a href="https://www.exemplo.com" title="Clique aqui">Visite nosso site</a></li>
+        <li><a href="https://www.exemplo.com" target="_blank" title="Abre em uma nova aba">Visite nosso site em uma nova aba</a></li>
+        <li><a href="https://www.exemplo.com" target="_self" title="Abre na mesma aba">Visite nosso site na mesma aba</a></li>
+        <li><a href="https://www.exemplo.com" target="_parent" title="Abre na aba pai">Visite nosso site na aba pai</a></li>
+        <li><a href="https://www.exemplo.com" target="_top" title="Abre na aba principal">Visite nosso site na aba principal</a></li>
+    </ul>
+
+    <a href="07-exemplo.html" title="Ir para o exemplo">Ir para o exemplo</a>
+</body>
+</html>
